@@ -1,0 +1,8 @@
+const http = require('http');
+http.createServer((req, res) => {
+    res.end('hello from docker!');
+
+})
+.listen(3000);
+console.log("servwer running on port 3000");
+
